@@ -5,6 +5,7 @@ public class BaseTest {
 
     @BeforeAll
     public static void setUp() {
+        Configuration.headless = false;
         Configuration.browserSize = "1920x1080";
         Configuration.baseUrl = "https://demoqa.com";
         Configuration.pageLoadStrategy = "eager";
